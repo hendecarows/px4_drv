@@ -6,6 +6,7 @@ KERNEL=="isdb6014video*", GROUP="video", MODE="0664"
 KERNEL=="pxm1urvideo*", GROUP="video", MODE="0664"
 KERNEL=="pxs1urvideo*", GROUP="video", MODE="0664"
 KERNEL=="isdbt2071video*", GROUP="video", MODE="0664"
+KERNEL=="isdbt6013video*", GROUP="video", MODE="0664"
 
 # rootless Docker や pcscd グループのない環境を含め、内蔵カードリーダーへアクセスできるよう読み書きを許可する
 SUBSYSTEM=="px4card", MODE="0666"
